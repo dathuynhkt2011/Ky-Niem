@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kỷ niệm</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./page.css">
+</head>
+
+<body onclick="playAudio()">
+    <canvas id="c" width="948" height="586"></canvas>
+    <div id="wrapper">
+        <h1>Bám nhau được</h1>
+
+        <div id="info">
+            <div class="one">
+                <img src="https://i.pinimg.com/originals/e2/a6/a7/e2a6a7a75212d5202e797e25b07870b0.gif" class="avt">
+                <p>Xà tinh 🐉</p>
+            </div>
+            <div id="heart">
+                ❤
+                <date>0</date>
+                <b>Ngày rùi nè..</b>
+            </div>
+            <div class="two">
+                <img src="https://i.pinimg.com/originals/04/d9/77/04d977489dbc01b64af50f8b8896c7d9.gif"
+                    class="avt">
+                <p>Cá 🐟</p>
+            </div>
+        </div>
+
+        <div id="clock-box">
+            <div id="clock">
+                <div class="time-container">
+                    <div class="time-part" id="hours">00</div>:
+                    <div class="time-part" id="minutes">00</div>:
+                    <div class="time-part" id="seconds">00</div>
+                </div>
+            </div>
+        </div>
+
+        <audio id="myAudio">
+            <source src="./Mê Em….mp3" type="audio/mp3">
+        </audio>
+
+    </div>
+    <script src="./page.js"></script>
+
+</body>
+
+</html>
